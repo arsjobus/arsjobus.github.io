@@ -150,42 +150,25 @@ window._wpemojiSettings = {"baseUrl":"https:\/\/s.w.org\/images\/core\/emoji\/16
 			<h3>Releases</h3>
 <p class="itch-embed"><iframe frameborder="0" src="https://itch.io/embed/5394652?bg_color=222222&amp;fg_color=eeeeee&amp;link_color=42dca3&amp;border_color=363636" width="552" height="167"><a href="https://arsjobus.itch.io/crunch-4x4">Crunch 4&times;4 by A&middot;R&middot;Shepherd</a></iframe></p>
 <h3>About this Project</h3>
-<p>CRUNCH 4&times;4 is an endless off-road driving game inspired by the classic Flash-era 4&times;4 racing games. Take control of a rugged yellow truck and tackle an ever-changing dirt track filled with hills, ramps, obstacles and rival drivers. Collect snacks, manage your fuel, avoid wrecks and see how far you can make it before your truck runs out of fuel or takes too much damage.</p>
+<p>CRUNCH 4&times;4 is an endless off-road driving game inspired by the classic Flash-era 4&times;4 racing games. Take control of a rugged truck and tackle an ever-changing dirt track filled with hills, ramps, obstacles and rival drivers. Collect snacks, manage your fuel, avoid wrecks and see how far you can make it before your truck runs out of fuel or takes too much damage.</p>
 <p>The game features procedurally generated terrain, physics-driven vehicle handling and a variety of environments to drive through. What starts as a straightforward off-road run gradually becomes a challenge of balancing speed, fuel, damage and positioning against the other trucks on the track.</p>
 <h3>My Role</h3>
 <p>I developed the game using Phaser and TypeScript, building the driving mechanics, physics simulation, procedural terrain generation, gameplay systems and visual presentation. The project recreates the feel of a classic arcade-style 4&times;4 racer while introducing original mechanics and artwork.</p>
 <p>The truck physics were developed around a custom rigid-body simulation with suspension, wheel contact, acceleration, braking, collisions and airtime. The terrain is generated endlessly using seeded procedural generation, with hills, ramps and changing track conditions. I also implemented rival truck behaviour, collision damage, wrecks, drafting and takedowns.</p>
 <p>All of the game&rsquo;s visual assets are generated programmatically, including the trucks, environments, props and user interface. The game cycles through four distinct biomes: forest, desert, snowfield and swamp. Additional visual effects include mud particles, tire tracks, dust, sparks and debris.</p>
-<p>Beyond the core driving experience, I implemented a progression system featuring a garage, vehicle upgrades, paint schemes, high scores, daily challenges and achievements. The project also includes automated tests covering physics, terrain generation, gameplay systems, audio sequencing and progression.</p>
-<h3>Features</h3>
-<ul>
-<li>Endless procedurally generated off-road tracks.</li>
-<li>Custom vehicle physics with suspension, acceleration, braking and collisions.</li>
-<li>Four environments: forest, desert, snowfield and swamp.</li>
-<li>Rival trucks with independent driving behaviour and collision physics.</li>
-<li>Four-lane depth system with obstacles and lane changing.</li>
-<li>Collectible snacks, fuel cans and repair wrenches.</li>
-<li>Ramps, jumps, mud, tire tracks and dynamic particle effects.</li>
-<li>Vehicle damage, wrecks, takedowns and drafting.</li>
-<li>Garage with vehicle upgrades and unlockable paint schemes.</li>
-<li>High scores, daily challenges and achievements.</li>
-</ul>
+<p>Beyond the core driving experience, I implemented a progression system featuring a garage, vehicle upgrades, paint schemes, high scores and achievements. The project also includes automated tests covering physics, terrain generation, gameplay systems, audio sequencing and progression.</p>
 <h3>Controls</h3>
-<p>CRUNCH 4&times;4 is designed to be played with a keyboard. Hold the accelerator to drive, manage your speed and move between lanes to avoid obstacles and rival trucks.</p>
+<p>CRUNCH 4&times;4 is designed to be played with a keyboard, touch screen, or gamepad controller. Hold the accelerator to drive, manage your speed and move between lanes to avoid obstacles and rival trucks.</p>
 <h4>Keyboard</h4>
-<ul>
+<ul id="game-controls">
 <li><strong>D / RIGHT ARROW</strong> &ndash; Accelerate</li>
 <li><strong>A / LEFT ARROW</strong> &ndash; Brake / Reverse</li>
-<li><strong>W / UP ARROW</strong> &ndash; Move away from the camera</li>
-<li><strong>S / DOWN ARROW</strong> &ndash; Move towards the camera</li>
-<li><strong>Q / E</strong> &ndash; Change depth</li>
-<li><strong>R</strong> &ndash; Reset truck upright</li>
+<li><strong>W / UP ARROW</strong> &ndash; Drift Lanes (Change Upper)</li>
+<li><strong>S / DOWN ARROW</strong> &ndash; Drift Lanes (Change Lower)</li>
 <li><strong>M</strong> &ndash; Mute all audio</li>
 <li><strong>N</strong> &ndash; Toggle music</li>
 <li><strong>H</strong> &ndash; Toggle debug overlay</li>
-<li><strong>SPACE / ENTER</strong> &ndash; Restart after game over</li>
 <li><strong>G</strong> &ndash; Open garage (game-over screen)</li>
-<li><strong>D</strong> &ndash; Start daily challenge (game-over screen)</li>
 </ul>
 <h3>Development</h3>
 <p>Built with Phaser, TypeScript and the Web Audio API. The project uses a custom physics simulation and procedural generation systems, with automated tests for the core gameplay mechanics.</p>
